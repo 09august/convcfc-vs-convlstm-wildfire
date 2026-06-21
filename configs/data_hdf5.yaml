@@ -1,0 +1,11 @@
+data_dir: dataset_hdf5
+batch_size: 16
+n_leading_observations: 5
+n_leading_observations_test_adjustment: 5
+crop_side_length: 128
+load_from_hdf5: true
+num_workers: 1
+remove_duplicate_features: false
+features_to_keep: null
+return_doy: false
+data_fold_id: 0

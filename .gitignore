@@ -1,0 +1,25 @@
+# Local Python environments and editor state
+.venv/
+.vscode/
+__pycache__/
+*.py[cod]
+
+# Upstream reference checkout; this project contains the required adapted code.
+WildfireSpreadTS/
+
+# Local datasets (download separately)
+dataset/
+dataset_hdf5/
+*.hdf5
+*.tif
+
+# Local experiment tracking and large training artifacts
+wandb/
+outputs/
+
+# Downloaded source archives
+*.zip
+
+# OS/editor files
+.DS_Store
+Thumbs.db

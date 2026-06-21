@@ -1,0 +1,14 @@
+seed_everything: 0
+optimizer:
+  class_path: torch.optim.AdamW
+  init_args:
+    lr: 0.001
+model:
+  class_path: CfCLightning
+  init_args:
+    n_channels: 40
+    loss_function: Jaccard
+    feature_channels: 32
+    hidden_channels: 32
+do_train: true
+do_test: true
